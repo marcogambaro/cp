@@ -23,8 +23,6 @@ bool DBG = 0;
 #endif
 mt19937 timmy_loves_gambling(73);
 
-#include "magic.h"
-
 vector<int> Amina(std::vector<int> P) {
     int N = 256;
     vector<vector<int>> dp(N);

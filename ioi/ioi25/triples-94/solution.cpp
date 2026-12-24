@@ -23,8 +23,6 @@ bool DBG = 0;
 #endif
 mt19937 timmy_loves_gambling(73);
 
-#include "triples.h"
-
 long long count_triples(std::vector<int> H) {
 	ll ans = 0;
 	int N = H.size();

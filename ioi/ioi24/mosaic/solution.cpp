@@ -23,8 +23,6 @@ bool DBG = 0;
 #endif
 mt19937 timmy_loves_gambling(73);
 
-#include "mosaic.h"
-
 vec<long long> mosaic(vec<int> X, vec<int> Y, vec<int> T, vec<int> B, vec<int> L, vec<int> R) {
     int N = X.size();
     int Q = T.size();

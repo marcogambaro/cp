@@ -23,8 +23,6 @@ bool DBG = 0;
 #endif
 mt19937 timmy_loves_gambling(73);
 
-#include "partition.h"
-
 vector<int> add_numbers(vector<int> A, int K, int M) {
     int N = A.size();
     sort(rall(A));

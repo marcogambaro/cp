@@ -23,8 +23,6 @@ bool DBG = 0;
 #endif
 mt19937 timmy_loves_gambling(73);
 
-#include "squirrel.h"
-
 void solve(int N, vector<vector<int>> A, long long& answer, vector<int>& solution) {
     vec<pii> V(N*(N+1)/2+1);
     for(int i=0; i<N; i++) for(int j=0; j<=i; j++) V[A[i][j]] = {i, j};

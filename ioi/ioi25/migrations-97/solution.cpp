@@ -23,8 +23,6 @@ bool DBG = 0;
 #endif
 mt19937 timmy_loves_gambling(73);
 
-#include "migrations.h"
-
 constexpr int MAXN = 10000;
 
 vec<vec<int>> G(MAXN);

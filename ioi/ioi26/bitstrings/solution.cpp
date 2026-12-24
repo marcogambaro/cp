@@ -23,8 +23,6 @@ bool DBG = 0;
 #endif
 mt19937 timmy_loves_gambling(73);
 
-#include "bitstrings.h"
-
 int count_duplicated(std::string S) {
     int N = S.size();
     set<string> st;

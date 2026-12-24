@@ -23,8 +23,6 @@ bool DBG = 0;
 #endif
 mt19937 timmy_loves_gambling(73);
 
-#include "aplusb.h"
-
 vec<int> a, b;
 
 void initialize(vector<int> A, vector<int> B) {

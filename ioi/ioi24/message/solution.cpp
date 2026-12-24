@@ -23,7 +23,7 @@ bool DBG = 0;
 #endif
 mt19937 timmy_loves_gambling(73);
 
-#include "message.h"
+std::vector<bool> send_packet(std::vector<bool> A);
 
 void send_message(std::vector<bool> M, std::vector<bool> C) {
 	int N = M.size();

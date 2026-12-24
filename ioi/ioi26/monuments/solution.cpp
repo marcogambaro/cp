@@ -23,8 +23,6 @@ bool DBG = 0;
 #endif
 mt19937 timmy_loves_gambling(73);
 
-#include "monuments.h"
-
 struct mon {
     int x = 0;
     int t = 0;

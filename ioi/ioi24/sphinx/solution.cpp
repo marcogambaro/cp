@@ -23,7 +23,7 @@ bool DBG = 0;
 #endif
 mt19937 timmy_loves_gambling(73);
 
-#include "sphinx.h"
+int perform_experiment(std::vector<int> E);
 
 struct DSU {
 	vec<int> t;

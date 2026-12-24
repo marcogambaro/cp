@@ -23,8 +23,6 @@ bool DBG = 0;
 #endif
 mt19937 timmy_loves_gambling(73);
 
-#include "classroom.h"
-
 vec<int> beep(int i, int r) {
     if(r%3 == 0)      return {i, 63};
     else if(r%3 == 1) return {63, i};

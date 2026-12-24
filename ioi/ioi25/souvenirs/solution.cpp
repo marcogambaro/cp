@@ -23,7 +23,7 @@ bool DBG = 0;
 #endif
 mt19937 timmy_loves_gambling(73);
 
-#include "souvenirs.h"
+pair<vector<int>, long long> transaction(long long M);
 
 int n;
 vector<ll> tot, V;
@@ -39,19 +39,6 @@ void finish() {
 	for(int i=0; i<n; i++) 
 		while(tot[i] < i) query(V[i]);
 }
-/*
-10
-900
-560
-340
-9
-8
-7
-6
-5
-4
-3
-*/
 
 void recurse(vector<int> &f, ll mn, ll r) {
 	if(V[f.front()] != -1) exit(1);

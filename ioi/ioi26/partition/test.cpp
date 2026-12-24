@@ -23,8 +23,6 @@ bool DBG = 0;
 #endif
 mt19937 timmy_loves_gambling2(73);
 
-#include "partition.h"
-
 signed main() {
     int N = 10, M = 20;
     uniform_int_distribution<int> dm(1, M);

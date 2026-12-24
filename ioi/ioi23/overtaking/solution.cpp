@@ -23,8 +23,6 @@ bool DBG = 0;
 #endif
 mt19937 timmy_loves_gambling(73);
 
-#include "overtaking.h"
-
 struct node {
     int l = 0, r = 0;
     ll lazy = -1;

@@ -23,8 +23,6 @@ bool DBG = 0;
 #endif
 mt19937 timmy_loves_gambling(73);
 
-#include "worldmap.h"
-
 std::vector<std::vector<int>> create_map(int N, int M, std::vector<int> A, std::vector<int> B) {
 	vec<int> vis(N+1);
 	vec<vec<int>> g(N+1), tb(2*N, vec<int>(2*N));

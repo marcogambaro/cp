@@ -23,7 +23,10 @@ bool DBG = 0;
 #endif
 mt19937 timmy_loves_gambling(73);
 
-#include "vision.h"
+int add_and(std::vector<int> Ns);
+int add_or(std::vector<int> Ns);
+int add_xor(std::vector<int> Ns);
+int add_not(int N);
 
 int N, M, K;
 

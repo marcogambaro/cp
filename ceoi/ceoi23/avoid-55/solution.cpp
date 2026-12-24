@@ -23,7 +23,8 @@ bool DBG = 0;
 #endif
 mt19937 timmy_loves_gambling(73);
 
-#include "avoid.h"
+void send(std::vector<int>);
+std::vector<int> wait();
 
 std::pair<int, int> solve1() {
 	for(int i = 0; i < 10; i++) {

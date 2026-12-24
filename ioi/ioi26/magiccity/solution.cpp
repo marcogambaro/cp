@@ -23,8 +23,6 @@ bool DBG = 0;
 #endif
 mt19937 timmy_loves_gambling(73);
 
-#include "magiccity.h"
-
 pair<vector<int>, vector<pair<int, int>>> construct(int K) {
     vec<int> type;
     vec<pii> edg;
